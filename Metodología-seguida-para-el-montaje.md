@@ -57,16 +57,17 @@ Luego, verificamos que el protocolo se haya establecido correctamente con los si
 
 # R1
 
-![r1protocol](imagenes\r1ipprotocol.png)
+![r1protocol](imagenes/r1ipprotocol.png)
 
 # R2
-![r2protocol](imagenes\r2ipprotocol.png)
+![r2protocol](imagenes/r2ipprotocol.png)
  
 # ISP
-![ISPprotocol](imagenes\ispprotocol.png)
+![ISPprotocol](imagenes/ispprotocol.png)
 
 ***
 
-Después de hacer todas las configuraciones pudimos verificar que ya había conexión entre los routers.
+Después de hacer todas las configuraciones pudimos verificar que ya había conexión entre los routers, ya que nos aparecían en color verde.
 
-![verificacion](imagenes\verificacion.png)
+![verificacion](imagenes/verificacion.png)
+
