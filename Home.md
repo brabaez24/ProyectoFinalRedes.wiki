@@ -7,6 +7,5 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 Integrantes:
 * Brayan Baez
 * Melissa Pérez
-https://github.com/brabaez24/ProyectoFinalRedes/blob/main/imagenes/TheNewNow_redes_shutterstock_407198587-1200x600.jpg
 
 
