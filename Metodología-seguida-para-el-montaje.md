@@ -1,0 +1,1 @@
+Para la topología del proyecto utilizamos como base el laboratorio 4, y de allí, agregamos la parte de la oficina y la casa inteligente.
