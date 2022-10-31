@@ -24,3 +24,6 @@
 * [Punto 3](https://github.com/brabaez24/ProyectoFinalRedes/wiki/R3)
 
 **Conclusiones, recomendaciones y referencias**
+* [Conclusiones y recomendaciones]()
+* [Referencias]()
+
