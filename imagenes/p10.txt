@@ -1,0 +1,1313 @@
+1. Campus
+
+-SWITCH1
+
+sw1#show running-config 
+Building configuration...
+
+Current configuration : 3189 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname sw1
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ switchport trunk native vlan 99
+ switchport mode access
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/2
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/3
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/4
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/5
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/6
+ switchport access vlan 1005
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/7
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/8
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/9
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/10
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/11
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/12
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/13
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/14
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/15
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/16
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/17
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/18
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/19
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/20
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/21
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/22
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/23
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/24
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ ip address 191.58.99.2 255.255.255.0
+!
+ip default-gateway 190.38.99.1
+!
+banner motd ^C Bienvenido, ingrese la credencial ^C
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+
+-SWITCH2
+
+sw2#show running-config 
+Building configuration...
+
+Current configuration : 3161 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname sw2
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/2
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/3
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/4
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/5
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/6
+ switchport access vlan 99
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/7
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/8
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/9
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/10
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/11
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/12
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/13
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/14
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/15
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/16
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/17
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/18
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/19
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/20
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/21
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/22
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/23
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/24
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ ip address 191.58.99.3 255.255.255.0
+!
+ip default-gateway 190.38.99.1
+!
+banner motd ^CBienvenido, ingrese su credencial^C
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+-SWITCH3
+
+sw3#show running-config 
+Building configuration...
+
+Current configuration : 3228 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname sw3
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ switchport trunk native vlan 99
+ switchport mode access
+ spanning-tree link-type point-to-point
+ shutdown
+!
+interface FastEthernet0/2
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/3
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/4
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/5
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/6
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/7
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/8
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/9
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/10
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/11
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/12
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/13
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/14
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/15
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/16
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/17
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/18
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/19
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/20
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/21
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/22
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/23
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/24
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ ip address 191.58.99.4 255.255.255.0
+!
+ip default-gateway 190.38.99.1
+!
+banner motd ^CBienvenido, ingrese su credencial^C
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+
+-SWITCH4
+sw4#show running-config 
+Building configuration...
+
+Current configuration : 3161 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname sw4
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/2
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/3
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/4
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/5
+ switchport access vlan 99
+ switchport trunk native vlan 99
+ switchport mode trunk
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/6
+ switchport access vlan 99
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/7
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/8
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/9
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/10
+ switchport access vlan 35
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/11
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/12
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/13
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/14
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/15
+ switchport access vlan 20
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/16
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/17
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/18
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/19
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/20
+ switchport access vlan 40
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/21
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/22
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/23
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface FastEthernet0/24
+ switchport access vlan 55
+ spanning-tree link-type point-to-point
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ ip address 191.58.99.4 255.255.255.0
+!
+ip default-gateway 190.38.99.1
+!
+banner motd ^CBienvenido, ingrese la credencial^C
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+-R1
+
+R1#show running-config 
+Building configuration...
+
+Current configuration : 1685 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R1
+!
+!
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX1017FR8E-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ no ip address
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ no ip address
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1.20
+ encapsulation dot1Q 20
+ ip address 191.58.20.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.35
+ encapsulation dot1Q 35
+ ip address 191.58.35.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.40
+ encapsulation dot1Q 40
+ ip address 191.58.40.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.55
+ encapsulation dot1Q 55
+ ip address 191.58.55.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.99
+ encapsulation dot1Q 99 native
+ ip address 191.58.99.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface Serial0/3/0
+ ip address 12.130.10.2 255.255.255.192
+!
+interface Serial0/3/1
+ no ip address
+ clock rate 2000000
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router rip
+ network 12.0.0.0
+ network 191.58.0.0
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+!
+banner motd ^CBienvenido, ingrese la contrasena^C
+!
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line aux 0
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+end
+
+-R2
+R1#show running-config 
+Building configuration...
+
+Current configuration : 1685 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R1
+!
+!
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX1017FR8E-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ no ip address
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ no ip address
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1.20
+ encapsulation dot1Q 20
+ ip address 191.58.20.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.35
+ encapsulation dot1Q 35
+ ip address 191.58.35.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.40
+ encapsulation dot1Q 40
+ ip address 191.58.40.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.55
+ encapsulation dot1Q 55
+ ip address 191.58.55.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface FastEthernet0/1.99
+ encapsulation dot1Q 99 native
+ ip address 191.58.99.1 255.255.255.0
+ ip helper-address 191.58.10.1
+ ip helper-address 191.58.55.2
+!
+interface Serial0/3/0
+ ip address 12.130.10.2 255.255.255.192
+!
+interface Serial0/3/1
+ no ip address
+ clock rate 2000000
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router rip
+ network 12.0.0.0
+ network 191.58.0.0
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+!
+banner motd ^CBienvenido, ingrese la contrasena^C
+!
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line aux 0
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+end
+
+-ISP
+
+ISP#show running-config 
+Building configuration...
+
+Current configuration : 1367 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname ISP
+!
+!
+!
+enable password cisco
+!
+!
+!
+ip dhcp pool ip10
+ network 12.163.10.64 255.255.255.192
+ default-router 12.163.10.1
+ip dhcp pool WAN
+ network 13.130.10.64 255.255.255.192
+ default-router 12.130.10.65
+ dns-server 209.175.108.3
+ip dhcp pool wan
+ network 12.130.10.64 255.255.255.192
+ default-router 12.130.10.65
+ dns-server 209.175.108.3
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX10173A4V-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+no ip domain-lookup
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ ip address 209.175.108.1 255.255.255.224
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ ip address 12.130.10.65 255.255.255.192
+ duplex auto
+ speed auto
+!
+interface Serial0/3/0
+ ip address 12.130.10.1 255.255.255.192
+ clock rate 2000000
+!
+interface Serial0/3/1
+ ip address 9.9.9.18 255.255.255.252
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router rip
+ version 2
+ network 9.0.0.0
+ network 12.0.0.0
+ network 209.175.108.0
+ no auto-summary
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+!
+no cdp run
+!
+banner motd ^CBienvenido, ingrese sus credenciales^C
+!
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line aux 0
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+end
+
+-SW0
+
+SW0#show running-config 
+Building configuration...
+
+Current configuration : 1239 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname SW0
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+!
+interface FastEthernet0/2
+!
+interface FastEthernet0/3
+!
+interface FastEthernet0/4
+!
+interface FastEthernet0/5
+!
+interface FastEthernet0/6
+!
+interface FastEthernet0/7
+!
+interface FastEthernet0/8
+!
+interface FastEthernet0/9
+!
+interface FastEthernet0/10
+!
+interface FastEthernet0/11
+!
+interface FastEthernet0/12
+!
+interface FastEthernet0/13
+!
+interface FastEthernet0/14
+!
+interface FastEthernet0/15
+!
+interface FastEthernet0/16
+!
+interface FastEthernet0/17
+!
+interface FastEthernet0/18
+!
+interface FastEthernet0/19
+!
+interface FastEthernet0/20
+!
+interface FastEthernet0/21
+!
+interface FastEthernet0/22
+!
+interface FastEthernet0/23
+!
+interface FastEthernet0/24
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+ip default-gateway 209.175.108.0
+!
+banner motd ^CBienvenido, ingrese su credencial^C
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+
+-MULTILAYER SWITCH
+MS#show running-config 
+Building configuration...
+
+Current configuration : 2432 bytes
+!
+version 16.3.2
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname MS
+!
+!
+enable password cisco
+!
+!
+!
+!
+!
+!
+no ip cef
+ip routing
+!
+no ipv6 cef
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface GigabitEthernet1/0/1
+ switchport access vlan 200
+ switchport trunk native vlan 200
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/2
+ switchport trunk native vlan 200
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/3
+ switchport trunk native vlan 200
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/4
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/5
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/6
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/7
+!
+interface GigabitEthernet1/0/8
+!
+interface GigabitEthernet1/0/9
+!
+interface GigabitEthernet1/0/10
+ switchport access vlan 200
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/11
+ switchport access vlan 200
+!
+interface GigabitEthernet1/0/12
+!
+interface GigabitEthernet1/0/13
+!
+interface GigabitEthernet1/0/14
+!
+interface GigabitEthernet1/0/15
+!
+interface GigabitEthernet1/0/16
+!
+interface GigabitEthernet1/0/17
+!
+interface GigabitEthernet1/0/18
+!
+interface GigabitEthernet1/0/19
+!
+interface GigabitEthernet1/0/20
+!
+interface GigabitEthernet1/0/21
+ switchport access vlan 5
+!
+interface GigabitEthernet1/0/22
+ switchport trunk native vlan 200
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/23
+ switchport trunk native vlan 200
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/0/24
+ switchport trunk native vlan 200
+ switchport mode access
+ switchport nonegotiate
+!
+interface GigabitEthernet1/1/1
+!
+interface GigabitEthernet1/1/2
+!
+interface GigabitEthernet1/1/3
+!
+interface GigabitEthernet1/1/4
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan200
+ mac-address 0030.f25d.b101
+ ip address 192.168.208.100 255.255.255.0
+!
+router rip
+!
+ip default-gateway 192.168.205.1
+ip classless
+!
+ip flow-export version 9
+!
+!
+!
+banner motd ^CEsta configurando el Multilayer Switch^C
+!
+!
+!
+!
+line con 0
+ password cisco
+ login
+!
+line aux 0
+!
+line vty 0 4
+ password cisco
+ login
+line vty 5 15
+ password cisco
+ login
+!
+!
+!
+!
+end
+
+
+
+
+

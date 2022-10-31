@@ -12,43 +12,43 @@ El procedimiento que se utilizó fue el siguiente:
 
 -En el router 1, entramos al terminal y colocamos los siguientes comandos:
 
-- R1#configure terminal
+    - R1#configure terminal
 
--  R1(config)#router rip
+    -  R1(config)#router rip
 
-- R1(config-router)#network 12.0.0.0
+    - R1(config-router)#network 12.0.0.0
 
-- R1(config-router)#network 191.58.0.0
+    - R1(config-router)#network 191.58.0.0
 
-- R1(config-router)#end
+    - R1(config-router)#end
 
 Luego, en el router 2:
 
-- R2#configure terminal
+    - R2#configure terminal
 
-- R2(config)#router rip
+    - R2(config)#router rip
 
-- R2(config-router)#network 9.0.0.0
+    - R2(config-router)#network 9.0.0.0
 
-- R2(config-router)#network 192.168.13.0
+    - R2(config-router)#network 192.168.13.0
 
-- R2(config-router)#network 196.168.208.0
+    - R2(config-router)#network 196.168.208.0
 
--  R2(config-router)#end
+    -  R2(config-router)#end
 
 Y finalmente, el router ISP:
 
-- R2#configure terminal
+    - R2#configure terminal
 
-- R2(config)#router rip
+    - R2(config)#router rip
 
-- R2(config-router)#network 9.0.0.0
+    - R2(config-router)#network 9.0.0.0
 
-- R2(config-router)#network 12.0.0.0
+    - R2(config-router)#network 12.0.0.0
 
-- R2(config-router)#network 209.175.108.0
+    - R2(config-router)#network 209.175.108.0
 
--  R2(config-router)#end
+    -  R2(config-router)#end
 ---
 
 Luego, verificamos que el protocolo se haya establecido correctamente con los siguientes comandos:

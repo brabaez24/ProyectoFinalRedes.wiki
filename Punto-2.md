@@ -1,7 +1,7 @@
 
-## Verificación de la comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
+# Verificación de la comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
 
-Para verificarf conexión entre diferentes VLAN, realizamos dos formas. La primera, desde el terminal utilizamos el comando ping desde un PC a otro de una VLAN, de esta manera:
+Para verificar la conexión entre diferentes VLAN, realizamos dos formas. La primera, desde el terminal utilizamos el comando ping desde un PC a otro de una VLAN, de esta manera:
 
 ![ping](imagenes/intervlan2.jfif)
 
