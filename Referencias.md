@@ -1,5 +1,5 @@
 # Referencias
-3.- STP, RSTP, PVST+, PVRST, MSTP Y EtherChannel - REDES CONVERGENTES JAZMIIN. (n.d.). Google.com. Retrieved October 31, 2022, from https://sites.google.com/site/redesconvergentesjazmiin/unidad-v--switches-multicapa/3---stp-rstp-pvst-pvrst-mstp-y-etherchannel
+STP, RSTP, PVST+, PVRST, MSTP Y EtherChannel - REDES CONVERGENTES JAZMIIN. (n.d.). Google.com. Retrieved October 31, 2022, from https://sites.google.com/site/redesconvergentesjazmiin/unidad-v--switches-multicapa/3---stp-rstp-pvst-pvrst-mstp-y-etherchannel
 
 Benefits of SD-WAN - Cisco SD-WAN. (2020, February 17).
 
