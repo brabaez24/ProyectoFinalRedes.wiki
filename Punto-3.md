@@ -13,4 +13,5 @@ Para configar el protocolo Per VLAN Rapid Spanning Tree utilizamos los siguiente
     sw2#clear spanning-tree detected-protocols
 
 Y los verificamos con el comando show startup-config
+
 ![stprotocol](imagenes/sptr.png)
