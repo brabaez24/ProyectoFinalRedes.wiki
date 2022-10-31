@@ -10,12 +10,21 @@
 * [Punto 2](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto-2)
 * [Punto 3](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto-3)
 * [Punto 4](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto4)
+<<<<<<< HEAD
 * [Punto 5](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto5)
 * [Punto 6](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto6)
 * [Punto 7](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto7)
 * [Punto 8](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto8)
 * [Punto 9](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto9)
 * [Punto 10](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto10)
+=======
+* [Punto 5](https://github.com/brabaez24/ProyectoFinalRedes/Punto5)
+* [Punto 6](https://github.com/brabaez24/ProyectoFinalRedes/Punto6)
+* [Punto 7](https://github.com/brabaez24/ProyectoFinalRedes/Punto7)
+* [Punto 8](https://github.com/brabaez24/ProyectoFinalRedes/Punto8)
+* [Punto 9](https://github.com/brabaez24/ProyectoFinalRedes/Punto9)
+* [Punto 10](https://github.com/brabaez24/ProyectoFinalRedes/Punto10)
+>>>>>>> a4694330e7432bd265329cb2b4314773c463dea7
 
 
 **Resultados y Análisis**
