@@ -60,4 +60,4 @@ El lenguaje utilizado para este socket fue python y el código fue el siguiente:
 
 Además, podemos evidenciar que esta siendo funcional el script con el "True"
 
-![p1](<img width="690" alt="Captura de Pantalla 2022-10-31 a la(s) 1 37 44 a m" src="https://user-images.githubusercontent.com/93276000/198946524-b2b2a0cc-bb86-4836-b2ee-024a8c0c96b2.png">) 
+![p1](img width="690" alt="Captura de Pantalla 2022-10-31 a la(s) 1 37 44 a m" src="https://user-images.githubusercontent.com/93276000/198946524-b2b2a0cc-bb86-4836-b2ee-024a8c0c96b2.png") 
