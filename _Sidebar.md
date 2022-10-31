@@ -6,7 +6,7 @@
 * [Configuración y verificación](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Configuración-y-verificación--de-funcionamiento-de-la-topolog%C3%ADa)
 
 **Resultados de configuración / procedimiento**
-* [Punto 1](Punto1.md)
+* [Punto 1](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto4)
 * [Punto 2](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto-2)
 * [Punto 3](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto-3)
 * [Punto 4](https://github.com/brabaez24/ProyectoFinalRedes/wiki/Punto4)
